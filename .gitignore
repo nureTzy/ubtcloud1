@@ -1,0 +1,28 @@
+# Тәуелділіктер
+node_modules/
+
+# Жинақ (build)
+dist/
+build/
+.next/
+out/
+
+# Құпия файлдар
+.env
+.env.*
+!.env.example
+
+# Журналдар және кэш
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Редактор
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Жүйе файлдары
+Desktop.ini
